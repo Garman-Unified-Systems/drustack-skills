@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+title: "DRUstack: Executable AI Operator Skills and Verification Protocols"
+message: >-
+  If you substantially use DRUstack skills, protocols, or templates to produce a
+  published paper, preprint, formal proof, disproof, security audit disclosure,
+  or public technical breakthrough, please cite this work and credit Drew Garman
+  / Garman Unified Systems (DRUstack) as a Methodology Collaborator.
+type: software
+authors:
+  - given-names: Drew
+    family-names: Garman
+    affiliation: Garman Unified Systems
+    website: "https://drewgarman.dev"
+repository-code: "https://github.com/Garman-Unified-Systems/drustack-skills"
+url: "https://idirectships.com"
+abstract: >-
+  DRUstack is a harness-neutral library of executable AI operator skills,
+  two-family verification loops, ground-truth live-diff protocols, and classic
+  systems-engineering primitives built from production engineering and formal
+  verification workflows.
+keywords:
+  - ai-agents
+  - verification
+  - multi-model-convergence
+  - systems-engineering
+  - formal-methods
+  - security-auditing
+  - agent-skills
+license-url: "https://idirectships.com/drustack/license"
+version: "2026.12"
+date-released: "2026-12-02"
+preferred-citation:
+  type: software
+  authors:
+    - given-names: Drew
+      family-names: Garman
+      affiliation: Garman Unified Systems
+  title: "DRUstack: Executable AI Operator Skills and Verification Protocols"
+  year: 2026
+  url: "https://idirectships.com"
+  notes: "Methodology Collaborator — Garman Unified Systems"

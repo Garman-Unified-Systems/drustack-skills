@@ -1,0 +1,52 @@
+# DRUstack Skills (Garman Unified Systems)
+
+> Executable, harness-neutral AI operator skills, multi-model verification loops, security audit gates, and systems-engineering protocols for Claude Code, Codex CLI, Antigravity, Cursor, Windsurf, and VS Code.
+
+- Repository: https://github.com/Garman-Unified-Systems/drustack-skills
+- Publisher: Garman Unified Systems (https://idirectships.com)
+- Research Partner: BeaconLight-Research (https://github.com/BeaconLight-Research)
+- License: MIT + Collaborator Attribution (see ATTRIBUTION.md and CITATION.cff)
+- Integrity Manifest: skills/MANIFEST.sha256
+
+## Core Documentation
+
+- [README.md](README.md): Overview, 10-second install for 6 harnesses, and full 23-skill catalog.
+- [METHOD.md](METHOD.md): Canonical harness-neutral specification of the ABCD x DBNT x KISS improvement loop.
+- [STORY.md](STORY.md): Why ABCD, DBNT, and KISS were unified into a single closed loop.
+- [ATTRIBUTION.md](ATTRIBUTION.md): Collaborator-Attribution notice and academic citation terms.
+- [CITATION.cff](CITATION.cff): Machine-readable citation metadata.
+
+## Flagship Skills
+
+- [two-family-skeptic-convergence](skills/two-family-skeptic-convergence/SKILL.md): Independent blind analysis across two distinct AI model families plus hostile Skeptic kill pass.
+- [ground-truth-live-diff](skills/ground-truth-live-diff/SKILL.md): Mandatory read-only two-source diff between static/cached specs and live runtime state.
+- [ten-primitive-technical-wisdom](skills/ten-primitive-technical-wisdom/SKILL.md): 10 classic systems, logic, and engineering frameworks (Leveson STPA, Lakatos, Jaynes, Goldratt, Meadows, Boyd, Taleb, Shannon, Dijkstra, Deming) compiled into one decision rubric.
+- [deposit-ev-prior-audit-deduper](skills/deposit-ev-prior-audit-deduper/SKILL.md): Strict expected-value gate (EV_net > 0 with ruin veto) and prior-audit / known-issue deduplication.
+
+## Engineering, Auditing & Reliability Skills
+
+- [abcd-dbnt-kiss](skills/abcd-dbnt-kiss/SKILL.md): Full ABCD + DBNT + KISS closed-loop improvement protocol.
+- [abort](skills/abort/SKILL.md): Emergency killswitch for runaway background agents and tasks.
+- [bug-hunt](skills/bug-hunt/SKILL.md): 3-agent (Hunter -> Skeptic -> Referee) bug triangulation for pre-production and PR review.
+- [continuity_ledger](skills/continuity_ledger/SKILL.md): Intra-session ledger checkpointing to survive /clear without lossy compaction drift.
+- [debug](skills/debug/SKILL.md): Read-only runtime failure investigation using logs, database state, and git history.
+- [describe_pr](skills/describe_pr/SKILL.md): Generate and publish structured PR descriptions from diffs and commit history.
+- [fix-ci](skills/fix-ci/SKILL.md): Diagnose and fix GitHub Actions CI failures systematically.
+- [hook-developer](skills/hook-developer/SKILL.md): Reference and creation guide for agent lifecycle hooks.
+- [hop-map-audit](skills/hop-map-audit/SKILL.md): Enumerate handoff seams and check failure-vs-success discriminability (YES/NO/VOID).
+- [init-project](skills/init-project/SKILL.md): Scaffold AI-ready repository structure (AGENTS.md, .agent/ledger.md, settings).
+- [interrogate](skills/interrogate/SKILL.md): Structured requirement gathering with explicit pros/cons and recommendations.
+- [merge-pr-stack](skills/merge-pr-stack/SKILL.md): Cascade-merge dependent PR stacks in topological order without branch-deletion auto-close.
+- [mutation-testing](skills/mutation-testing/SKILL.md): Verify that tests catch real faults rather than only happy paths.
+- [neutral-audit](skills/neutral-audit/SKILL.md): Single-stage, bias-free code observation of a file or component.
+- [skeptic-panel](skills/skeptic-panel/SKILL.md): Convene a 2-5 persona parallel debate panel before one-way doors.
+- [task-contract](skills/task-contract/SKILL.md): Define unambiguous completion criteria (TASK_CONTRACT.md) before implementation.
+- [test-driven-development](skills/test-driven-development/SKILL.md): Enforce the red-green-refactor TDD cycle.
+- [validate-agent](skills/validate-agent/SKILL.md): Validate library and framework choices (VALID/OUTDATED/DEPRECATED/RISKY).
+- [verify-before-acting](skills/verify-before-acting/SKILL.md): Audit claimed state against live reality via read-only probes before acting.
+
+## Release-Gate & Templates
+
+- [scripts/release-gate.sh](scripts/release-gate.sh): Public-release scanner for secrets, home paths, and denylisted terms across working tree and git history.
+- [templates/gate.sh](templates/gate.sh): Reusable local verification gate template.
+- [templates/repo-gate.yml](templates/repo-gate.yml): Reusable GitHub Actions release-gate workflow.
